@@ -1,6 +1,6 @@
 # Olá, eu sou o Rhonnye 👋
 
-Estudante de **Ciência da Computação na UFPB** (conclusão em dez/2026), em João Pessoa, Paraíba.
+Graduado em **Ciência da Computação na UFPB** (conclusão em dez/2026), em João Pessoa, Paraíba.
 Trabalho com **dados e desenvolvimento**: pipelines com dados de satélite, modelos de machine learning e sistemas web para a saúde pública.
 
 🎯 **Interesses:** Engenharia e Análise de Dados · Machine Learning · IA aplicada à Segurança
@@ -47,4 +47,4 @@ Trabalho com **dados e desenvolvimento**: pipelines com dados de satélite, mode
 
 ### 📫 Contato
 
-[LinkedIn](https://www.linkedin.com/in/rhonnye-wendell) · [E-mail](mailto:SEU_EMAIL_AQUI)
+[LinkedIn](https://www.linkedin.com/in/rhonnye-wendell) · [E-mail](mailto:rhonnyesoaress@gmail.com)
