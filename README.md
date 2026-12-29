@@ -33,7 +33,8 @@ Trabalho com **dados e desenvolvimento**: pipelines com dados de satélite, mode
 | [Motor de Antifraude](https://github.com/zzdavix/Antifraude-Minimo-Viavel-ESD) | Detecção de fraude em tempo real com Event Sourcing, CQRS, SAGA e Circuit Breaker (projeto em equipe) | FastAPI, PostgreSQL, Redis, React, Docker |
 | [Deep Learning](https://github.com/rhonnyesoaress/deeplearning) | MLP x CNN no Fashion-MNIST e autoencoders para remover ruído de imagens | TensorFlow/Keras, scikit-learn |
 | [Machine-Learning](https://github.com/rhonnyesoaress/Machine-Learning) | Classificação de tumores (benigno/maligno) com dados radiômicos, PCA, Árvore de Decisão e MLP | Python, scikit-learn |
-| [MemórIA](https://github.com/rhonnyesoaress/metodos-UFPB) | Apoio a idosos com Alzheimer, aplicando padrões de projeto (Factory, Adapter, Strategy, Template Method) | Python, Streamlit |
+| [Biomassa da Paraíba](https://github.com/rhonnyesoaress/biomass-pb-tcc) | TCC: prevê perda, estabilidade ou ganho de biomassa nos 223 municípios (0,659 de acurácia balanceada) | Python, XGBoost, scikit-learn |
+| [Experimentos com LLMs](https://github.com/rhonnyesoaress/ai-engieneer) | Streaming, saída estruturada e cálculo de custo com Ollama e Gemini | Python, Pydantic |
 
 ---
 
